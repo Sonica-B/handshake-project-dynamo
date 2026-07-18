@@ -1,0 +1,11 @@
+# This Harbor task runs in a Linux Docker container. Enforce LF line endings
+# repo-wide so shell scripts (solve.sh, test.sh) and the Dockerfile never get
+# CRLF on a Windows checkout (which would break them with "bad interpreter").
+* text=auto eol=lf
+
+*.sh       text eol=lf
+*.py       text eol=lf
+*.toml     text eol=lf
+*.md       text eol=lf
+*.log      text eol=lf
+Dockerfile text eol=lf

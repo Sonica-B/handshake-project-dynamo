@@ -1,0 +1,22 @@
+# Claude Code local config
+.claude/
+
+# Harbor job outputs / logs
+jobs/
+logs/
+*.job
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Env / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
